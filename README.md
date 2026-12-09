@@ -1,2 +1,3 @@
 # carrinho-supermercado.
 Este projeto é um carrinho de compras de supermercado feito com HTML, CSS e JavaScript puro. Nele, a pessoa cadastra produtos com nome, preço e quantidade, vê o subtotal de cada item e o total da compra, e pode remover itens ou limpar o carrinho. Os campos são validados e o carrinho fica salvo no navegador, então os itens continuam lá mesmo depois de atualizar a página. Criei o projeto para praticar manipulação de listas, eventos, validação de dados e armazenamento no navegador, e para mostrar como aplico esses conceitos em uma situação do dia a dia.
+https://onecompiler.com/html/45bnbgsr6
